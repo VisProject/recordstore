@@ -115,25 +115,14 @@ summary:focus-visible {
   flex-shrink: 0;
 }
 
-.umg-globe {
-  inline-size: 26px;
-  block-size: 26px;
+.brand-logo {
+  inline-size: 52px;
+  block-size: 52px;
+  object-fit: contain;
 }
 
-.brand-wordmark {
-  display: flex;
-  flex-direction: column;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  line-height: 1.05;
-}
-
-.brand-wordmark small {
-  font-size: 0.46rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  opacity: 0.85;
+.site-header:not(.is-scrolled) .brand-logo {
+  filter: brightness(0) invert(1);
 }
 
 .primary-nav ul {

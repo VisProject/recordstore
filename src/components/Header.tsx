@@ -48,19 +48,9 @@ export function Header({
           <a
             href="#top"
             className="brand-lockup"
-            aria-label="Universal Music Indonesia Store home"
+            aria-label="Neko Records home"
           >
-            <svg viewBox="0 0 36 36" className="umg-globe" aria-hidden="true">
-              <circle cx="18" cy="18" r="15" fill="none" stroke="currentColor" strokeWidth="1.6" />
-              <ellipse cx="18" cy="18" rx="7" ry="15" fill="none" stroke="currentColor" strokeWidth="1.4" />
-              <line x1="3" y1="18" x2="33" y2="18" stroke="currentColor" strokeWidth="1.4" />
-              <path d="M5,11 Q18,14 31,11" fill="none" stroke="currentColor" strokeWidth="1.2" />
-              <path d="M5,25 Q18,22 31,25" fill="none" stroke="currentColor" strokeWidth="1.2" />
-            </svg>
-            <span className="brand-wordmark">
-              UNIVERSAL
-              <small>MUSIC INDONESIA STORE</small>
-            </span>
+            <img className="brand-logo" src="/neko-records-logo.png" alt="" />
           </a>
 
           <nav className="primary-nav" aria-label="Main navigation">
