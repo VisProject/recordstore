@@ -116,8 +116,8 @@ summary:focus-visible {
 }
 
 .brand-logo {
-  inline-size: 52px;
-  block-size: 52px;
+  inline-size: clamp(112px, 16vw, 180px);
+  block-size: auto;
   object-fit: contain;
 }
 
@@ -229,6 +229,12 @@ summary:focus-visible {
 
   .mobile-menu-trigger {
     display: inline-flex;
+  }
+}
+
+@media (max-width: 500px) {
+  .site-header-inner {
+    gap: 0.5rem;
   }
 }
 
